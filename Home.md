@@ -1,7 +1,7 @@
 # Working title #
 
 - **Target Audience:** 
-- **Game Type:*It never ends* 
+- **Game Type:** It never ends 
 - **Target Platforms:** PC
 - **Genre:** 
 - **Number of Players:** 
