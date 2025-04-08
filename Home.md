@@ -50,9 +50,9 @@
    - Modo multiplayer competitivo. 
    - Realidade virtual ou aumentada. 
 ### Cronograma ###
-1- Mês: Desenvolvimento da mecânica básica e da geração de blocos. 
-2- Mês: Implementação dos power-ups e da variedade de blocos.
-3- Mês: Design de interface e desenvolvimento dos gráficos. 
-4- Mês: Criação dos efeitos sonoros e da trilha sonora.
-5- Mês: Testes de jogabilidade e balanceamento do jogo. 
-6- Mês: Refinamento final, otimização e lançamento. 
+- Mês 1: Desenvolvimento da mecânica básica e da geração de blocos. 
+- Mês 2: Implementação dos power-ups e da variedade de blocos. 
+- Mês 3: Design de interface e desenvolvimento dos gráficos. 
+- Mês 4: Criação dos efeitos sonoros e da trilha sonora. 
+- Mês 5: Testes de jogabilidade e balanceamento do jogo. 
+- Mês 6: Refinamento final, otimização e lançamento. 
